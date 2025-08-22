@@ -1,0 +1,131 @@
+import React from "react";
+import "./App.css"; // tus estilos aquí
+
+export default function Home() {
+  return (
+    <div>
+      <header>
+        <div className="logo-container">
+          <img
+            src="logo.jpeg"
+            alt="Logo Detailing Center"
+            className="logo"
+          />
+        </div>
+        <h1>Detailing Center</h1>
+        <p>"Donde tu nave queda más guapa que tú"</p>
+      </header>
+
+      <div className="container">
+        <h2>Servicios</h2>
+
+        <h3>Autos</h3>
+        <div className="service">
+          <div className="service-content">
+            <h4>1. Lavado Expréss</h4>
+            <ul>
+              <li>Lavado sencillo de exterior (pintura y plásticos)</li>
+              <li>Aplicación de detallador exteriores</li>
+              <li>Limpieza de ventanas y vidrios</li>
+              <li>Lavado sencillo de rines y llantas</li>
+              <li>Sellador para rines</li>
+              <li>Abrillantado de llantas</li>
+            </ul>
+          </div>
+          <div className="price">$109</div>
+        </div>
+
+        <div className="service">
+          <div className="service-content">
+            <h4>2. Lavado Básico</h4>
+            <ul>
+              <li>Lavado detallado de exterior (pintura y plásticos)</li>
+              <li>Aspirado de interiores</li>
+              <li>Limpieza sencilla de interiores</li>
+            </ul>
+          </div>
+          <div className="price">$199</div>
+        </div>
+
+        <div className="service">
+          <div className="service-content">
+            <h4>3. Lavado Completo</h4>
+            <ul>
+              <li>Lavado detallado de exterior</li>
+              <li>Limpieza profunda de interiores con APC</li>
+              <li>Aplicación de detallador para interiores</li>
+            </ul>
+          </div>
+          <div className="price">$299</div>
+        </div>
+
+        <div className="service">
+          <div className="service-content">
+            <h4>4. Lavado Premium</h4>
+            <ul>
+              <li>Incluye todos los servicios del Lavado Completo</li>
+              <li>Lavado profundo de interiores (tapicería, alfombras y asientos)</li>
+              <li>Aplicación de detallador en tapicería</li>
+            </ul>
+          </div>
+          <div className="price">$599</div>
+        </div>
+
+        <h3>Motocicletas</h3>
+        <div className="service">
+          <div className="service-content">
+            <h4>1. Lavado Sencillo</h4>
+            <ul>
+              <li>Lavado de plásticos y pinturas</li>
+              <li>Aplicación de detallador</li>
+              <li>Lavado de rines</li>
+              <li>Abrillantado de llantas</li>
+            </ul>
+          </div>
+          <div className="price">$79</div>
+        </div>
+
+        <div className="service">
+          <div className="service-content">
+            <h4>2. Lavado Básico</h4>
+            <ul>
+              <li>Incluye Lavado Sencillo</li>
+              <li>Lavado detallado de rines</li>
+              <li>Lavado y lubricación de cadena</li>
+            </ul>
+          </div>
+          <div className="price">$119</div>
+        </div>
+
+        <div className="service">
+          <div className="service-content">
+            <h4>3. Lavado Completo</h4>
+            <ul>
+              <li>Incluye Lavado Básico</li>
+              <li>Lavado profundo del piñón interno</li>
+              <li>Lavado y detallado del motor</li>
+            </ul>
+          </div>
+          <div className="price">$209</div>
+        </div>
+      </div>
+
+      <footer>
+        <p>📍 Visítanos o agenda tu cita por WhatsApp</p>
+        <p>
+          Instagram:{" "}
+          <a href="https://www.instagram.com/detailing_.center00" target="_blank" rel="noreferrer">
+            @detailing_.center00
+          </a>
+        </p>
+        <p>
+          WhatsApp:{" "}
+          <a href="https://wa.me/521234567890" target="_blank" rel="noreferrer">
+            Chatea con nosotros
+          </a>
+        </p>
+        <p>&copy; 2025 Detailing Center. Todos los derechos reservados.</p>
+      </footer>
+    </div>
+  );
+}
